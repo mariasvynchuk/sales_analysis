@@ -26,3 +26,6 @@ Identified revenue drivers across different product categories and geographical 
 3. Statistical Validation
 
 Performed hypothesis testing (p-values) and correlation analysis to ensure that observed trends were statistically significant rather than incidental.
+
+**[Link to Tableau Dashboard](https://public.tableau.com/app/profile/mariia.svynchuk/viz/Project1Analysis_17714470174360/Story1)** 
+
